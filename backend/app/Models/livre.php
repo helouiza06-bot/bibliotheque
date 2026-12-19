@@ -4,7 +4,8 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class livre extends Model
+class Livre extends Model
 {
+    protected $table = 'livres';
     protected $fillable = ['titre', 'auteur', 'prix', 'quantite'];
 }
